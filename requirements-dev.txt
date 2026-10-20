@@ -1,0 +1,3 @@
+# Development-only dependency approved by docs/PRD.md.
+pytest>=7,<10
+

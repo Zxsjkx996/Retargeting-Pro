@@ -1,0 +1,46 @@
+HIERARCHY
+ROOT hips
+{
+  OFFSET 0 0 0
+  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+  JOINT spine
+  {
+    OFFSET 0 5 0
+    CHANNELS 3 Zrotation Xrotation Yrotation
+  }
+  JOINT left_upper_leg
+  {
+    OFFSET 2 -5 0
+    CHANNELS 3 Zrotation Xrotation Yrotation
+    JOINT left_lower_leg
+    {
+      OFFSET 0 -5 0
+      CHANNELS 3 Zrotation Xrotation Yrotation
+      JOINT left_foot
+      {
+        OFFSET 0 -5 1
+        CHANNELS 3 Zrotation Xrotation Yrotation
+      }
+    }
+  }
+  JOINT right_upper_leg
+  {
+    OFFSET -2 -5 0
+    CHANNELS 3 Zrotation Xrotation Yrotation
+    JOINT right_lower_leg
+    {
+      OFFSET 0 -5 0
+      CHANNELS 3 Zrotation Xrotation Yrotation
+      JOINT right_foot
+      {
+        OFFSET 0 -5 1
+        CHANNELS 3 Zrotation Xrotation Yrotation
+      }
+    }
+  }
+}
+MOTION
+Frames: 2
+Frame Time: 0.0333333
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

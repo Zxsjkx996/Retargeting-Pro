@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "ground_y": 0.0,
+  "scenarios": [
+    {
+      "name": "single_support",
+      "frames": [
+        {"frame": 1, "left_y": -0.01, "right_y": 0.25},
+        {"frame": 2, "left_y": 0.0, "right_y": 0.25},
+        {"frame": 3, "left_y": 0.005, "right_y": 0.24},
+        {"frame": 4, "left_y": 0.0, "right_y": 0.23}
+      ]
+    },
+    {
+      "name": "double_support_close",
+      "frames": [
+        {"frame": 1, "left_y": 0.004, "right_y": 0.006},
+        {"frame": 2, "left_y": -0.002, "right_y": 0.004},
+        {"frame": 3, "left_y": 0.003, "right_y": 0.005},
+        {"frame": 4, "left_y": 0.004, "right_y": 0.004}
+      ]
+    },
+    {
+      "name": "double_support_conflict",
+      "frames": [
+        {"frame": 1, "left_y": 0.0, "right_y": 0.08},
+        {"frame": 2, "left_y": -0.01, "right_y": 0.08},
+        {"frame": 3, "left_y": 0.0, "right_y": 0.08},
+        {"frame": 4, "left_y": 0.0, "right_y": 0.08}
+      ]
+    },
+    {
+      "name": "false_contact",
+      "frames": [
+        {"frame": 1, "left_y": 0.0, "right_y": 0.0},
+        {"frame": 2, "left_y": 0.18, "right_y": 0.18},
+        {"frame": 3, "left_y": 0.0, "right_y": 0.0},
+        {"frame": 4, "left_y": 0.18, "right_y": 0.18}
+      ]
+    },
+    {
+      "name": "support_switch",
+      "frames": [
+        {"frame": 1, "left_y": 0.0, "right_y": 0.2},
+        {"frame": 2, "left_y": 0.0, "right_y": 0.2},
+        {"frame": 3, "left_y": 0.0, "right_y": 0.2},
+        {"frame": 4, "left_y": 0.2, "right_y": 0.0},
+        {"frame": 5, "left_y": 0.2, "right_y": 0.0},
+        {"frame": 6, "left_y": 0.2, "right_y": 0.0}
+      ]
+    }
+  ]
+}

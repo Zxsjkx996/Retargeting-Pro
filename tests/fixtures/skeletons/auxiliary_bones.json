@@ -1,0 +1,27 @@
+{
+  "root": "hips",
+  "scene_unit": "cm",
+  "up_axis": "Y",
+  "joints": [
+    {"name": "hips", "parent": null, "length": 0.0, "has_animation": true},
+    {"name": "spine", "parent": "hips", "length": 12.0},
+    {"name": "left_upper_leg", "parent": "hips", "length": 40.0},
+    {"name": "left_leg_twist", "parent": "left_upper_leg", "length": 18.0},
+    {"name": "left_lower_leg", "parent": "left_upper_leg", "length": 38.0},
+    {"name": "left_foot", "parent": "left_lower_leg", "length": 12.0},
+    {"name": "right_upper_leg", "parent": "hips", "length": 40.0},
+    {"name": "right_leg_twist", "parent": "right_upper_leg", "length": 18.0},
+    {"name": "right_lower_leg", "parent": "right_upper_leg", "length": 38.0},
+    {"name": "right_foot", "parent": "right_lower_leg", "length": 12.0}
+  ],
+  "roles": {
+    "hips": "hips",
+    "spine": "spine",
+    "left_upper_leg": "left_upper_leg",
+    "left_lower_leg": "left_lower_leg",
+    "left_foot": "left_foot",
+    "right_upper_leg": "right_upper_leg",
+    "right_lower_leg": "right_lower_leg",
+    "right_foot": "right_foot"
+  }
+}

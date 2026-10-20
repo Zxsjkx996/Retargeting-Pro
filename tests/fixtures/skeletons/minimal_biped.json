@@ -1,0 +1,29 @@
+{
+  "source": {
+    "root": "source:hips",
+    "joints": [
+      "source:hips",
+      "source:spine",
+      "source:left_upper_leg",
+      "source:left_lower_leg",
+      "source:left_foot",
+      "source:right_upper_leg",
+      "source:right_lower_leg",
+      "source:right_foot"
+    ]
+  },
+  "target": {
+    "root": "target:hips",
+    "joints": [
+      "target:hips",
+      "target:spine",
+      "target:left_upper_leg",
+      "target:left_lower_leg",
+      "target:left_foot",
+      "target:right_upper_leg",
+      "target:right_lower_leg",
+      "target:right_foot"
+    ]
+  }
+}
+

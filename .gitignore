@@ -1,0 +1,36 @@
+# Local repository backup created during reinitialization
+.git-backup-*/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Editors
+.idea/
+.vscode/*.log
+
+# Build and local output
+build/
+dist/
+out/
+exports/
+tmp/
+*.egg-info/
+.venv/
+venv/
+
+# Maya local/generated files
+workspace.mel
+*.ma~
+*.mb~
+*.autosave
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
