@@ -4,12 +4,16 @@ Retarget Pro 是面向 Maya 2026 的半规范人形双足动作重定向工具�
 `retarget_pro/core`，Maya 场景操作位于 `retarget_pro/maya_adapter`，PySide 界面位于
 `retarget_pro/ui`。
 
+## 演示视频
+
+[观看或下载 Retarget Pro 演示视频](videos/maya_retargetpro.mp4)
+
 ## 支持范围
 
 - 正式支持 Autodesk Maya 2026、Python 3.11、PySide6 和 Maya 自带 `fbxmaya` 插件。
 - 面向半规范人形双足骨架。
 - 不承诺四足、任意未知骨架、完整 IK 或 HumanIK 复刻。
-- 仓库不包含 Maya 场景、FBX、演示资产或其他大型导出文件。
+- 仓库包含演示视频，不包含 Maya 场景、FBX 或其他测试场景资产。
 
 ## 安装
 
